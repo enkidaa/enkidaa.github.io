@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://enkidaa.github.io/sitemap.xml
